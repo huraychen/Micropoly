@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: micropoly-online
+    runtime: node
+    buildCommand: npm install --ignore-scripts
+    startCommand: npm start
+    healthCheckPath: /health
+    numInstances: 1
