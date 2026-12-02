@@ -1,1 +1,1 @@
-{"name":"micropoly-online","version":"0.7.1","private":true,"scripts":{"start":"node server.js","test":"node test_engine.js && node test_abandon.js && node test_bank.js && node test_online.js"},"engines":{"node":">=20"}}
+{"name":"micropoly-online","version":"0.7.2","private":true,"scripts":{"start":"node server.js","test":"node test_engine.js && node test_abandon.js && node test_bank.js && node test_online.js"},"engines":{"node":">=20"}}
